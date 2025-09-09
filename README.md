@@ -1,60 +1,34 @@
 <h2> Hello, my name is Edmilson de Albuquerque </h2>
 
-I'm a fullstack software developer from Recife, Pernambuco📍.
+I'm a fullstack software engineer with network engineering knowledge from Recife, Pernambuco📍.
 
-- Currently, I'm a volunteer Java Monitor in a social project called Start, which helps youngsters in the exercise of their technologial skills to secure their position as developers.
 ## 📌Front-End:
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" title="React"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" alt="JavaScript" title="JavaScript"/></code>
-</div>
+[![Front-End](https://skillicons.dev/icons?i=html,css,react,js&perline=6)](https://skillicons.dev)
+
 
 ## 📌Back-End:
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" alt="Java" title="Java"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/spring_boot.png" alt="SpringBoot" title="SpringBoot"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" alt="PostgreSQL" title="PostgreSQL"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/hibernate.png" alt="Hibernate" title="Hibernate"/></code>
+[![Back-End](https://skillicons.dev/icons?i=java,spring,hibernate,python,django,flask,fastapi,tensorflow,pytorch&perline=10&)](https://skillicons.dev)
 
-</div>
+## ☁️DevOps:
+[![DevOps](https://skillicons.dev/icons?i=aws,docker,githubactions&perline=6)](https://skillicons.dev)
 
-## ✔️Tests:
+## 🗃️Databases:
+[![Databases](https://skillicons.dev/icons?i=mysql,postgresql,redis,mongodb&perline=6)](https://skillicons.dev)
 
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/junit.png" alt="JUnit" title="JUnit"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mocikto.png" alt="mocikto" title="mocikto"/></code>
-</div>
+## 🧰Tools:
+[![Tools](https://skillicons.dev/icons?i=maven,gradle,vim,rabbitmq,figma,git,postman,bootstrap,anaconda&perline=10)](https://skillicons.dev)
 
-## 📦Containerization:
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" title="Docker"/></code>
-</div>
+## 🖥️IDEs:
+[![IDEs](https://skillicons.dev/icons?i=rider,idea,pycharm,androidstudio,eclipse,vscode,visualstudio&perline=10)](https://skillicons.dev)
 
-## 📚🧰Libraries and Tools:
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/swagger.png" alt="Swagger" title="Swagger"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/flyway.png" alt="Flyway" title="Flyway"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/lombok.png" alt="Lombok" title="Lombok"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mapstruct.png" alt="Mapstruct" title="Mapstruct"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/flask.png" alt="Flask" title="Flask"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" alt="NumPy" title="NumPy"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pandas.png" alt="Pandas" title="Pandas"/></code>
-</div>
+## 💻Linux Distros:
+[![SOs](https://skillicons.dev/icons?i=mint,kali,ubuntu,debian&perline=10)](https://skillicons.dev)
 
-## ✍️Studying:
-<div>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/aws.png" alt="AWS" title="AWS"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rabbitmq.png" alt="RabbitMQ" title="RabbitMQ"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/sonarqube.png" alt="SonarQube" title="SonarQube"/></code>
-<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/kubernetes.png" alt="Kubernetes" title="Kubernetes"/></code>
-</div>
 
-  
-  
+## ✍️Studying (ordered by Priority):
+[![Studying](https://skillicons.dev/icons?i=cs,dotnet,angular,ts,kubernetes,grafana,prometheus,kotlin&perline=10)](https://skillicons.dev)
+
+
   ### Connect with me: <br/>
 <div>
   <a href="mailto:edmilsonjunior075@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
