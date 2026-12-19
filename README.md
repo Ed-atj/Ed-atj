@@ -1,6 +1,7 @@
 <h2> Hello, my name is Edmilson de Albuquerque </h2>
 
-I'm a fullstack software engineer with network engineering knowledge from Recife, Pernambuco📍.
+I'm a fullstack software engineer from Recife, Pernambuco, with a background in network engineering. I've worked with COBOL and IBM EGL on legacy banking systems, refactoring CNPJ fields to support alphanumeric formats. Currently, I work with Java and Spring Boot on a project handling duplicates and integrating with multiple legacy parts of the bank.
+
 
 ## 📌Front-End:
 [![Front-End](https://skillicons.dev/icons?i=html,css,react,js&perline=6)](https://skillicons.dev)
